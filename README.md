@@ -1,6 +1,6 @@
 <div align="center">
 
-# ¡Hola! Soy Tatiana Alba 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:1E1B4B&height=200&section=header&text=Tatiana%20Alba&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=Desarrolladora+FullStack;JavaScript+%7C+NestJS+%7C+TypeORM;Construyendo+APIs+robustas;Aprendiendo+algo+nuevo+cada+d%C3%ADa" alt="Typing SVG" />
 
@@ -8,7 +8,11 @@
 
 ---
 
+<div align="center">
+
 ### 🚀 Sobre mí
+
+</div>
 
 - 💻 Actualmente trabajo con **JavaScript**, **NestJS**, **TypeORM** y **Swagger** para crear APIs
 - 🔧 Uso **Git** y **GitHub** con flujo de trabajo **SCRUM** en equipo
@@ -18,19 +22,19 @@
 
 ---
 
-### 🛠️ Tecnologías que conozco
-
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=js,nestjs,typeorm,postgresql,docker,git,github,vercel,postman,vscode,androidstudio,java,expo)
+### 🛠️ Tecnologías que conozco
+
+<img src="https://skillicons.dev/icons?i=js,nestjs,typeorm,postgresql,docker,git,github,vercel,postman,vscode,androidstudio,java,expo" />
 
 </div>
 
 ---
 
-### ☁️ Base de datos y despliegue
-
 <div align="center">
+
+### ☁️ Base de datos y despliegue
 
 ![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
@@ -40,20 +44,23 @@
 
 ---
 
-### 📊 Actividad en GitHub
-
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=angietatianaalbaamado-bot&show_icons=true&theme=default&hide_border=true)
+### 📊 Actividad en GitHub
+
+<img src="https://github-readme-stats.vercel.app/api?username=angietatianaalbaamado-bot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
+<img src="https://github-readme-streak-stats.demolab.com/?user=angietatianaalbaamado-bot&theme=tokyonight&hide_border=true" width="48%" />
 
 </div>
 
 ---
 
-### 🤝 Conéctate conmigo
-
 <div align="center">
 
+### 🤝 Conéctate conmigo
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angie-tatiana-alba-amado-325a84358)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,100:3B82F6&height=100&section=footer" width="100%"/>
 
 </div>
