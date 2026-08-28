@@ -1,6 +1,6 @@
 <div align="center">
 
-# ¡Hola! Soy Tatiana Alba 
+# ¡Hola! Soy Tatiana Alba 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=Desarrolladora+FullStack;JavaScript+%7C+NestJS+%7C+TypeORM;Construyendo+APIs+robustas;Aprendiendo+algo+nuevo+cada+d%C3%ADa" alt="Typing SVG" />
 
@@ -22,19 +22,19 @@
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=js,nestjs,typeorm,postgres,docker,git,github,vercel)
+![Skills](https://skillicons.dev/icons?i=js,nestjs,typeorm,postgresql,docker,git,github,vercel,postman,vscode,androidstudio,java,expo)
 
 </div>
 
 ---
 
-### ☁️ Herramientas de despliegue y base de datos
+### ☁️ Base de datos y despliegue
 
 <div align="center">
 
-<img src="https://neon.tech/favicon.ico" width="40" height="40" alt="Neon" title="Neon"/>&nbsp;&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=vercel" width="40" height="40" alt="Vercel" title="Vercel"/>&nbsp;&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" title="Docker"/>
+![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=postgresql&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 </div>
 
