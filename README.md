@@ -10,21 +10,21 @@
 
 <div align="center">
 
-### 🚀 Sobre mí
+###  Sobre mí
 
 </div>
 
-- 💻 Actualmente trabajo con **JavaScript**, **NestJS**, **TypeORM** y **Swagger** para crear APIs
-- 🔧 Uso **Git** y **GitHub** con flujo de trabajo **SCRUM** en equipo
-- ☁️ Despliego proyectos con **Docker**, **Vercel**, **Render**, **Railway** y bases de datos en **Neon**
-- ✅ Me enfoco en pruebas unitarias y buenas prácticas de código limpio
-- 📫 Contáctame por LinkedIn: [angie-tatiana-alba-amado](https://www.linkedin.com/in/angie-tatiana-alba-amado-325a84358)
+-  Actualmente trabajo con **JavaScript**, **NestJS**, **TypeORM** y **Swagger** para crear APIs
+-  Uso **Git** y **GitHub** con flujo de trabajo **SCRUM** en equipo
+-  Despliego proyectos con **Docker**, **Vercel**, **Render**, **Railway** y bases de datos en **Neon**
+-  Me enfoco en pruebas unitarias y buenas prácticas de código limpio
+-  Contáctame por LinkedIn: [angie-tatiana-alba-amado](https://www.linkedin.com/in/angie-tatiana-alba-amado-325a84358)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:000000&height=4&width=100%25"/>
 
 <div align="center">
 
-### 🛠️ Tecnologías que conozco
+###  Tecnologías que conozco
 
 <img src="https://skillicons.dev/icons?i=js,nestjs,typeorm,postgresql,docker,git,github,vercel,postman,vscode,androidstudio,java,expo" />
 
@@ -34,7 +34,7 @@
 
 <div align="center">
 
-### ☁️ Base de datos y despliegue
+###  Base de datos y despliegue
 
 ![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
@@ -46,7 +46,7 @@
 
 <div align="center">
 
-### 🤝 Conéctate conmigo
+###  Conéctate conmigo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angie-tatiana-alba-amado-325a84358)
 
