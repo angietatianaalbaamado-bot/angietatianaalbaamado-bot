@@ -1,6 +1,6 @@
 <div align="center">
 
-# ¡Hola! Soy Tatiana Alba 👋
+# ¡Hola! Soy Tatiana Alba 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=Desarrolladora+FullStack;JavaScript+%7C+NestJS+%7C+TypeORM;Construyendo+APIs+robustas;Aprendiendo+algo+nuevo+cada+d%C3%ADa" alt="Typing SVG" />
 
