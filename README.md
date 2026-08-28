@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hola, soy Tatiana Alba 👋
 
-<!--
-**angietatianaalbaamado-bot/angietatianaalbaamado-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrolladora FullStack
 
-Here are some ideas to get you started:
+- 💻 Trabajo con JavaScript, NestJS, TypeORM y Swagger para crear APIs
+- 🔧 Uso Git y GitHub con flujo SCRUM en equipo
+- 🐳 Despliego con Docker, Vercel, Render y Railway
+- ✅ Me enfoco en pruebas unitarias y buenas prácticas de código
+- 📫 Contáctame por LinkedIn: en/angie-tatiana-alba-amado-325a84358
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologías que conozco
+
+![JavaScript](https://skillicons.dev/icons?i=js)
+![Nest.js](https://skillicons.dev/icons?i=nestjs)
+![TypeORM](https://skillicons.dev/icons?i=typeorm)
+![Docker](https://skillicons.dev/icons?i=docker)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![Vercel](https://skillicons.dev/icons?i=vercel)
+
+### Conéctate conmigo
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angie-tatiana-alba-amado-325a84358)
