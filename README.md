@@ -6,7 +6,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1E3A8A&height=4&width=100%25"/>
 
 <div align="center">
 
@@ -20,7 +20,7 @@
 - ✅ Me enfoco en pruebas unitarias y buenas prácticas de código limpio
 - 📫 Contáctame por LinkedIn: [angie-tatiana-alba-amado](https://www.linkedin.com/in/angie-tatiana-alba-amado-325a84358)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:000000&height=4&width=100%25"/>
 
 <div align="center">
 
@@ -30,7 +30,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1E3A8A&height=4&width=100%25"/>
 
 <div align="center">
 
@@ -42,18 +42,7 @@
 
 </div>
 
----
-
-<div align="center">
-
-### 📊 Actividad en GitHub
-
-<img src="https://github-readme-stats.vercel.app/api?username=angietatianaalbaamado-bot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-<img src="https://github-readme-streak-stats.demolab.com/?user=angietatianaalbaamado-bot&theme=tokyonight&hide_border=true" width="48%" />
-
-</div>
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:000000&height=4&width=100%25"/>
 
 <div align="center">
 
